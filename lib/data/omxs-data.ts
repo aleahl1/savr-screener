@@ -50,7 +50,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 94.0,
     insiderOwnership: 1.2,
     institutionalOwnership: 52.0,
-    numberOfOwners: 159250,
+    antalAgare: 159250,
   },
   {
     id: 'VOLV-B',
@@ -101,7 +101,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 82.0,
     insiderOwnership: 8.5,
     institutionalOwnership: 60.0,
-    numberOfOwners: 306000,
+    antalAgare: 306000,
   },
   {
     id: 'SAND',
@@ -152,7 +152,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 97.5,
     insiderOwnership: 0.8,
     institutionalOwnership: 68.0,
-    numberOfOwners: 192500,
+    antalAgare: 192500,
   },
   {
     id: 'SEB-A',
@@ -203,7 +203,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 88.0,
     insiderOwnership: 4.5,
     institutionalOwnership: 72.0,
-    numberOfOwners: 271000,
+    antalAgare: 271000,
   },
   {
     id: 'SWED-A',
@@ -254,7 +254,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 90.0,
     insiderOwnership: 2.5,
     institutionalOwnership: 65.0,
-    numberOfOwners: 164000,
+    antalAgare: 164000,
   },
   {
     id: 'HM-B',
@@ -305,7 +305,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 60.0,
     insiderOwnership: 27.5,
     institutionalOwnership: 45.0,
-    numberOfOwners: 142500,
+    antalAgare: 142500,
   },
   {
     id: 'ATCO-A',
@@ -356,7 +356,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 85.0,
     insiderOwnership: 6.5,
     institutionalOwnership: 70.0,
-    numberOfOwners: 424000,
+    antalAgare: 424000,
   },
   {
     id: 'ALFA',
@@ -407,7 +407,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 96.0,
     insiderOwnership: 1.5,
     institutionalOwnership: 72.0,
-    numberOfOwners: 142500,
+    antalAgare: 142500,
   },
   {
     id: 'ESSITY-B',
@@ -458,7 +458,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 88.0,
     insiderOwnership: 5.5,
     institutionalOwnership: 62.0,
-    numberOfOwners: 132500,
+    antalAgare: 132500,
   },
   {
     id: 'INVE-B',
@@ -509,7 +509,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 75.0,
     insiderOwnership: 14.5,
     institutionalOwnership: 58.0,
-    numberOfOwners: 429000,
+    antalAgare: 429000,
   },
   {
     id: 'SKF-B',
@@ -560,7 +560,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 86.0,
     insiderOwnership: 4.5,
     institutionalOwnership: 66.0,
-    numberOfOwners: 58400,
+    antalAgare: 58400,
   },
   {
     id: 'SSAB-A',
@@ -611,7 +611,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 88.0,
     insiderOwnership: 5.5,
     institutionalOwnership: 55.0,
-    numberOfOwners: 53700,
+    antalAgare: 53700,
   },
   {
     id: 'TELE2-B',
@@ -662,7 +662,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 82.0,
     insiderOwnership: 8.5,
     institutionalOwnership: 55.0,
-    numberOfOwners: 50500,
+    antalAgare: 50500,
   },
   {
     id: 'TEL2-TELIA',
@@ -713,7 +713,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 72.0,
     insiderOwnership: 1.5,
     institutionalOwnership: 50.0,
-    numberOfOwners: 53600,
+    antalAgare: 53600,
   },
   {
     id: 'EVO',
@@ -764,7 +764,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 92.0,
     insiderOwnership: 2.5,
     institutionalOwnership: 78.0,
-    numberOfOwners: 164000,
+    antalAgare: 164000,
   },
   {
     id: 'NIBE-B',
@@ -815,7 +815,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 95.0,
     insiderOwnership: 1.5,
     institutionalOwnership: 62.0,
-    numberOfOwners: 53700,
+    antalAgare: 53700,
   },
   {
     id: 'HEXA-B',
@@ -866,7 +866,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 88.0,
     insiderOwnership: 5.5,
     institutionalOwnership: 70.0,
-    numberOfOwners: 192500,
+    antalAgare: 192500,
   },
   {
     id: 'KINV-B',
@@ -917,7 +917,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 72.0,
     insiderOwnership: 12.5,
     institutionalOwnership: 58.0,
-    numberOfOwners: 45700,
+    antalAgare: 45700,
   },
   {
     id: 'SWMA',
@@ -968,7 +968,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 85.0,
     insiderOwnership: 3.5,
     institutionalOwnership: 62.0,
-    numberOfOwners: 57000,
+    antalAgare: 57000,
   },
   {
     id: 'SCA-B',
@@ -1019,7 +1019,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 82.0,
     insiderOwnership: 8.5,
     institutionalOwnership: 58.0,
-    numberOfOwners: 55700,
+    antalAgare: 55700,
   },
   {
     id: 'HUSQ-B',
@@ -1070,7 +1070,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 82.0,
     insiderOwnership: 8.5,
     institutionalOwnership: 55.0,
-    numberOfOwners: 47700,
+    antalAgare: 47700,
   },
   {
     id: 'BILI-A',
@@ -1121,7 +1121,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 85.0,
     insiderOwnership: 5.5,
     institutionalOwnership: 60.0,
-    numberOfOwners: 44500,
+    antalAgare: 44500,
   },
   {
     id: 'LOOMIS',
@@ -1172,7 +1172,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 88.0,
     insiderOwnership: 2.5,
     institutionalOwnership: 68.0,
-    numberOfOwners: 46500,
+    antalAgare: 46500,
   },
   {
     id: 'ELUX-B',
@@ -1223,7 +1223,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 72.0,
     insiderOwnership: 12.5,
     institutionalOwnership: 52.0,
-    numberOfOwners: 44500,
+    antalAgare: 44500,
   },
   {
     id: 'BALD-B',
@@ -1274,7 +1274,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 65.0,
     insiderOwnership: 18.5,
     institutionalOwnership: 45.0,
-    numberOfOwners: 49100,
+    antalAgare: 49100,
   },
   {
     id: 'HUFV-A',
@@ -1325,7 +1325,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 32.0,
     insiderOwnership: 38.5,
     institutionalOwnership: 35.0,
-    numberOfOwners: 44500,
+    antalAgare: 44500,
   },
   {
     id: 'SECU-B',
@@ -1376,7 +1376,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 90.0,
     insiderOwnership: 1.5,
     institutionalOwnership: 72.0,
-    numberOfOwners: 48500,
+    antalAgare: 48500,
   },
   {
     id: 'CAST',
@@ -1427,7 +1427,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 88.0,
     insiderOwnership: 3.5,
     institutionalOwnership: 65.0,
-    numberOfOwners: 47700,
+    antalAgare: 47700,
   },
   {
     id: 'BURE',
@@ -1478,7 +1478,7 @@ export const omxsStocks: Stock[] = [
     floatPct: 75.0,
     insiderOwnership: 14.5,
     institutionalOwnership: 48.0,
-    numberOfOwners: 43700,
+    antalAgare: 43700,
   },
   {
     id: 'ADDTECH-B',
@@ -1529,6 +1529,6 @@ export const omxsStocks: Stock[] = [
     floatPct: 82.0,
     insiderOwnership: 8.5,
     institutionalOwnership: 62.0,
-    numberOfOwners: 49700,
+    antalAgare: 49700,
   },
 ]

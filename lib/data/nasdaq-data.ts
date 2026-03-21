@@ -50,7 +50,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 58.5,
-    numberOfOwners: 7300000,
+    antalAgare: 7300000,
   },
   {
     id: 'MSFT',
@@ -101,7 +101,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.05,
     institutionalOwnership: 72.5,
-    numberOfOwners: 7075000,
+    antalAgare: 7075000,
   },
   {
     id: 'NVDA',
@@ -152,7 +152,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.2,
     insiderOwnership: 0.35,
     institutionalOwnership: 65.5,
-    numberOfOwners: 6775000,
+    antalAgare: 6775000,
   },
   {
     id: 'AMZN',
@@ -203,7 +203,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.6,
     insiderOwnership: 0.09,
     institutionalOwnership: 62.5,
-    numberOfOwners: 5575000,
+    antalAgare: 5575000,
   },
   {
     id: 'GOOGL',
@@ -254,7 +254,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.2,
     insiderOwnership: 0.06,
     institutionalOwnership: 68.5,
-    numberOfOwners: 5650000,
+    antalAgare: 5650000,
   },
   {
     id: 'META',
@@ -305,7 +305,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.4,
     insiderOwnership: 0.28,
     institutionalOwnership: 72.5,
-    numberOfOwners: 4450000,
+    antalAgare: 4450000,
   },
   {
     id: 'TSLA',
@@ -356,7 +356,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.2,
     insiderOwnership: 0.12,
     institutionalOwnership: 42.5,
-    numberOfOwners: 2350000,
+    antalAgare: 2350000,
   },
   {
     id: 'AVGO',
@@ -407,7 +407,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.15,
     institutionalOwnership: 75.5,
-    numberOfOwners: 2785000,
+    antalAgare: 2785000,
   },
   {
     id: 'COST',
@@ -458,7 +458,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.18,
     institutionalOwnership: 72.5,
-    numberOfOwners: 1345000,
+    antalAgare: 1345000,
   },
   {
     id: 'NFLX',
@@ -509,7 +509,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 397500,
+    antalAgare: 397500,
   },
   {
     id: 'ASML',
@@ -560,7 +560,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.02,
     institutionalOwnership: 72.5,
-    numberOfOwners: 392500,
+    antalAgare: 392500,
   },
   {
     id: 'AMD',
@@ -611,7 +611,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.6,
     insiderOwnership: 0.25,
     institutionalOwnership: 68.5,
-    numberOfOwners: 367500,
+    antalAgare: 367500,
   },
   {
     id: 'ADBE',
@@ -662,7 +662,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.18,
     institutionalOwnership: 82.5,
-    numberOfOwners: 332500,
+    antalAgare: 332500,
   },
   {
     id: 'QCOM',
@@ -713,7 +713,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 72.5,
-    numberOfOwners: 341000,
+    antalAgare: 341000,
   },
   {
     id: 'INTC',
@@ -764,7 +764,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.06,
     institutionalOwnership: 62.5,
-    numberOfOwners: 292500,
+    antalAgare: 292500,
   },
   {
     id: 'PEP',
@@ -815,7 +815,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.12,
     institutionalOwnership: 72.5,
-    numberOfOwners: 347500,
+    antalAgare: 347500,
   },
   {
     id: 'CSCO',
@@ -866,7 +866,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.04,
     institutionalOwnership: 72.5,
-    numberOfOwners: 362500,
+    antalAgare: 362500,
   },
   {
     id: 'INTU',
@@ -917,7 +917,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.22,
     institutionalOwnership: 78.5,
-    numberOfOwners: 334000,
+    antalAgare: 334000,
   },
   {
     id: 'AMGN',
@@ -968,7 +968,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.08,
     institutionalOwnership: 78.5,
-    numberOfOwners: 324000,
+    antalAgare: 324000,
   },
   {
     id: 'AMAT',
@@ -1019,7 +1019,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 78.5,
-    numberOfOwners: 331000,
+    antalAgare: 331000,
   },
   {
     id: 'SBUX',
@@ -1070,7 +1070,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.12,
     institutionalOwnership: 72.5,
-    numberOfOwners: 291250,
+    antalAgare: 291250,
   },
   {
     id: 'GILD',
@@ -1121,7 +1121,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 302500,
+    antalAgare: 302500,
   },
   {
     id: 'ISRG',
@@ -1172,7 +1172,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.05,
     institutionalOwnership: 82.5,
-    numberOfOwners: 336000,
+    antalAgare: 336000,
   },
   {
     id: 'LRCX',
@@ -1223,7 +1223,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 294250,
+    antalAgare: 294250,
   },
   {
     id: 'KLAC',
@@ -1274,7 +1274,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 291250,
+    antalAgare: 291250,
   },
   {
     id: 'MU',
@@ -1325,7 +1325,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.18,
     institutionalOwnership: 72.5,
-    numberOfOwners: 301000,
+    antalAgare: 301000,
   },
   {
     id: 'ADI',
@@ -1376,7 +1376,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 296250,
+    antalAgare: 296250,
   },
   {
     id: 'PYPL',
@@ -1427,7 +1427,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.05,
     institutionalOwnership: 72.5,
-    numberOfOwners: 284250,
+    antalAgare: 284250,
   },
   {
     id: 'PANW',
@@ -1478,7 +1478,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.12,
     institutionalOwnership: 82.5,
-    numberOfOwners: 306000,
+    antalAgare: 306000,
   },
   {
     id: 'SNPS',
@@ -1529,7 +1529,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.12,
     institutionalOwnership: 82.5,
-    numberOfOwners: 294250,
+    antalAgare: 294250,
   },
   {
     id: 'CDNS',
@@ -1580,7 +1580,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 286250,
+    antalAgare: 286250,
   },
   {
     id: 'MRVL',
@@ -1631,7 +1631,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.35,
     institutionalOwnership: 72.5,
-    numberOfOwners: 281250,
+    antalAgare: 281250,
   },
   {
     id: 'REGN',
@@ -1682,7 +1682,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.2,
     insiderOwnership: 0.25,
     institutionalOwnership: 78.5,
-    numberOfOwners: 282750,
+    antalAgare: 282750,
   },
   {
     id: 'VRTX',
@@ -1733,7 +1733,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 311000,
+    antalAgare: 311000,
   },
   {
     id: 'MDLZ',
@@ -1784,7 +1784,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.05,
     institutionalOwnership: 72.5,
-    numberOfOwners: 291250,
+    antalAgare: 291250,
   },
   {
     id: 'BKNG',
@@ -1835,7 +1835,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.05,
     institutionalOwnership: 82.5,
-    numberOfOwners: 324000,
+    antalAgare: 324000,
   },
   {
     id: 'ORLY',
@@ -1886,7 +1886,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.8,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 282750,
+    antalAgare: 282750,
   },
   {
     id: 'MELI',
@@ -1937,7 +1937,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 72.5,
-    numberOfOwners: 299250,
+    antalAgare: 299250,
   },
   {
     id: 'ABNB',
@@ -1988,7 +1988,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.12,
     institutionalOwnership: 65.5,
-    numberOfOwners: 286250,
+    antalAgare: 286250,
   },
   {
     id: 'TEAM',
@@ -2039,7 +2039,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.35,
     institutionalOwnership: 62.5,
-    numberOfOwners: 274250,
+    antalAgare: 274250,
   },
   {
     id: 'WDAY',
@@ -2090,7 +2090,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.25,
     institutionalOwnership: 72.5,
-    numberOfOwners: 277750,
+    antalAgare: 277750,
   },
   {
     id: 'ZS',
@@ -2141,7 +2141,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.55,
     institutionalOwnership: 55.5,
-    numberOfOwners: 266250,
+    antalAgare: 266250,
   },
   {
     id: 'CRWD',
@@ -2192,7 +2192,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.35,
     institutionalOwnership: 65.5,
-    numberOfOwners: 291250,
+    antalAgare: 291250,
   },
   {
     id: 'DXCM',
@@ -2243,7 +2243,7 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.18,
     institutionalOwnership: 72.5,
-    numberOfOwners: 264250,
+    antalAgare: 264250,
   },
   {
     id: 'IDXX',
@@ -2294,6 +2294,6 @@ export const nasdaqStocks: Stock[] = [
     floatPct: 99.5,
     insiderOwnership: 0.08,
     institutionalOwnership: 82.5,
-    numberOfOwners: 269250,
+    antalAgare: 269250,
   },
 ]
